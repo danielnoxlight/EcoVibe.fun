@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     'EcoVibe is a fan club dedicated to creating and sharing sustainable eco products across Europe. Join our green movement today.',
   keywords: ['eco products', 'sustainable', 'green', 'Europe', 'eco club', 'ecovibe'],
+  icons: {
+    icon: '/images/ecovibe-logo.png',
+    apple: '/images/ecovibe-logo.png',
+  },
   openGraph: {
     title: 'EcoVibe — Eco Products Fan Club Europe',
     description: 'Creating sustainable eco products across Europe. Join the green movement.',
